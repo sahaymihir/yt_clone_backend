@@ -1,0 +1,8 @@
+// Node Specific
+node_modules/
+
+// For formatting
+.prettierrc
+
+// Obvious
+.env
